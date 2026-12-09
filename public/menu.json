@@ -1,50 +1,6 @@
 {
   "foods": [
     {
-      "id": "bakla_corbasi",
-      "name": {
-        "tr": "Bakla Çorbası",
-        "ru": "Суп",
-        "en": "Soup"
-      },
-      "calories": 258,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/bakla_corbasi.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/bakla_corbasi.jpg"
-    },
-    {
-      "id": "terbiyeli_kofte",
-      "name": {
-        "tr": "Terbiyeli Köfte",
-        "ru": "Котлеты",
-        "en": "Meatballs"
-      },
-      "calories": 231,
-      "thumbUrl": "https://info.manas.edu.kg/uploads/kantin/foods/175.jpg",
-      "fullPhotoUrl": "https://info.manas.edu.kg/uploads/kantin/foods/175.jpg"
-    },
-    {
-      "id": "spagetti",
-      "name": {
-        "tr": "Spagetti",
-        "ru": "Spagetti",
-        "en": "Spagetti"
-      },
-      "calories": 360,
-      "thumbUrl": "https://info.manas.edu.kg/uploads/kantin/foods/232.jpg",
-      "fullPhotoUrl": "https://info.manas.edu.kg/uploads/kantin/foods/232.jpg"
-    },
-    {
-      "id": "meyve",
-      "name": {
-        "tr": "Meyve",
-        "ru": "Фрукты",
-        "en": "Fruit"
-      },
-      "calories": 60,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/meyve.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/meyve.jpg"
-    },
-    {
       "id": "eriste_corbasi",
       "name": {
         "tr": "Erişte Çorbası",
@@ -232,6 +188,17 @@
       "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/kekikli_kebap.jpg"
     },
     {
+      "id": "meyve",
+      "name": {
+        "tr": "Meyve",
+        "ru": "Фрукты",
+        "en": "Fruit"
+      },
+      "calories": 60,
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/meyve.jpg",
+      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/meyve.jpg"
+    },
+    {
       "id": "etli_nohut",
       "name": {
         "tr": "Etli Nohut",
@@ -399,15 +366,6 @@
   ],
   "menus": [
     {
-      "date": "2026-12-08",
-      "items": [
-        "bakla_corbasi",
-        "terbiyeli_kofte",
-        "spagetti",
-        "meyve"
-      ]
-    },
-    {
       "date": "2026-12-09",
       "items": [
         "eriste_corbasi",
@@ -519,6 +477,6 @@
   "meta": {
     "timezone": "Asia/Bishkek",
     "source": "manas_kantin",
-    "lastUpdated": "2026-12-08T09:55:46.311Z"
+    "lastUpdated": "2026-12-09T09:49:00.364Z"
   }
 }
