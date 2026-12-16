@@ -230,7 +230,7 @@
           "id": "sutlac_s",
           "name": "SÜTLAÇ (S)",
           "price": 60,
-          "photoUrl": "https://info.manas.edu.kg/uploads/kantin/T7kvPeBid8Jjo1-GhsHcpeh8MKNuN2FH.jpg"
+          "photoUrl": "/uploads/kantin/kiraathane/T7kvPeBid8Jjo1-GhsHcpeh8MKNuN2FH.jpg"
         }
       ]
     },
@@ -316,6 +316,6 @@
   "meta": {
     "timezone": "Asia/Bishkek",
     "currency": "KGS",
-    "lastUpdated": "2026-12-15T18:26:57.091Z"
+    "lastUpdated": "2026-12-16T11:04:18.162Z"
   }
 }

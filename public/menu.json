@@ -52,8 +52,8 @@
         "en": "Soup"
       },
       "calories": 168,
-      "thumbUrl": "https://info.manas.edu.kg/uploads/kantin/foods/27.jpg",
-      "fullPhotoUrl": "https://info.manas.edu.kg/uploads/kantin/foods/27.jpg"
+      "thumbUrl": "/uploads/kantin/foods/27.jpg",
+      "fullPhotoUrl": "/uploads/kantin/foods/27.jpg"
     },
     {
       "id": "patates_musakka",
@@ -63,8 +63,8 @@
         "en": "Patates Musakka"
       },
       "calories": 345,
-      "thumbUrl": "https://info.manas.edu.kg/uploads/kantin/foods/130.jpg",
-      "fullPhotoUrl": "https://info.manas.edu.kg/uploads/kantin/foods/130.jpg"
+      "thumbUrl": "/uploads/kantin/foods/130.jpg",
+      "fullPhotoUrl": "/uploads/kantin/foods/130.jpg"
     },
     {
       "id": "sehriyeli_pirinc_pilavi",
@@ -118,8 +118,8 @@
         "en": "Sebzeli Tavuk Göğsü"
       },
       "calories": 297,
-      "thumbUrl": "https://info.manas.edu.kg/uploads/kantin/foods/1zxVbLodRq1x1T2pNWJKisPXl0VFw91t.jpg",
-      "fullPhotoUrl": "https://info.manas.edu.kg/uploads/kantin/foods/1zxVbLodRq1x1T2pNWJKisPXl0VFw91t.jpg"
+      "thumbUrl": "/uploads/kantin/foods/1zxVbLodRq1x1T2pNWJKisPXl0VFw91t.jpg",
+      "fullPhotoUrl": "/uploads/kantin/foods/1zxVbLodRq1x1T2pNWJKisPXl0VFw91t.jpg"
     },
     {
       "id": "bors_corbasi",
@@ -129,8 +129,8 @@
         "en": "Soup"
       },
       "calories": 240,
-      "thumbUrl": "https://info.manas.edu.kg/uploads/kantin/foods/4.jpg",
-      "fullPhotoUrl": "https://info.manas.edu.kg/uploads/kantin/foods/4.jpg"
+      "thumbUrl": "/uploads/kantin/foods/4.jpg",
+      "fullPhotoUrl": "/uploads/kantin/foods/4.jpg"
     },
     {
       "id": "kirgiz_mantisi",
@@ -140,8 +140,8 @@
         "en": "Turkish Dumplings"
       },
       "calories": 490,
-      "thumbUrl": "https://info.manas.edu.kg/uploads/kantin/foods/111.jpg",
-      "fullPhotoUrl": "https://info.manas.edu.kg/uploads/kantin/foods/111.jpg"
+      "thumbUrl": "/uploads/kantin/foods/111.jpg",
+      "fullPhotoUrl": "/uploads/kantin/foods/111.jpg"
     },
     {
       "id": "lokma_tatlisi",
@@ -162,8 +162,8 @@
         "en": "Soup"
       },
       "calories": 155,
-      "thumbUrl": "https://info.manas.edu.kg/uploads/kantin/foods/caqN-bC5CCSEpJPC2z8VZIeMz5JADJl0.jpg",
-      "fullPhotoUrl": "https://info.manas.edu.kg/uploads/kantin/foods/caqN-bC5CCSEpJPC2z8VZIeMz5JADJl0.jpg"
+      "thumbUrl": "/uploads/kantin/foods/caqN-bC5CCSEpJPC2z8VZIeMz5JADJl0.jpg",
+      "fullPhotoUrl": "/uploads/kantin/foods/caqN-bC5CCSEpJPC2z8VZIeMz5JADJl0.jpg"
     },
     {
       "id": "et_haslama",
@@ -206,8 +206,8 @@
         "en": "White Beans with Meat"
       },
       "calories": 310,
-      "thumbUrl": "https://info.manas.edu.kg/uploads/kantin/foods/pabaa7jSH35TlhwxZGFI7fxRhQvEUliK.jpg",
-      "fullPhotoUrl": "https://info.manas.edu.kg/uploads/kantin/foods/pabaa7jSH35TlhwxZGFI7fxRhQvEUliK.jpg"
+      "thumbUrl": "/uploads/kantin/foods/pabaa7jSH35TlhwxZGFI7fxRhQvEUliK.jpg",
+      "fullPhotoUrl": "/uploads/kantin/foods/pabaa7jSH35TlhwxZGFI7fxRhQvEUliK.jpg"
     },
     {
       "id": "cacik",
@@ -228,8 +228,8 @@
         "en": "Soup"
       },
       "calories": 125,
-      "thumbUrl": "https://info.manas.edu.kg/uploads/kantin/foods/42.jpg",
-      "fullPhotoUrl": "https://info.manas.edu.kg/uploads/kantin/foods/42.jpg"
+      "thumbUrl": "/uploads/kantin/foods/42.jpg",
+      "fullPhotoUrl": "/uploads/kantin/foods/42.jpg"
     },
     {
       "id": "soslu_kofte",
@@ -250,8 +250,8 @@
         "en": "Spagetti"
       },
       "calories": 360,
-      "thumbUrl": "https://info.manas.edu.kg/uploads/kantin/foods/232.jpg",
-      "fullPhotoUrl": "https://info.manas.edu.kg/uploads/kantin/foods/232.jpg"
+      "thumbUrl": "/uploads/kantin/foods/232.jpg",
+      "fullPhotoUrl": "/uploads/kantin/foods/232.jpg"
     },
     {
       "id": "ezogelin_corbasi",
@@ -272,8 +272,8 @@
         "en": "Kıymalı Pırasa"
       },
       "calories": 225,
-      "thumbUrl": "https://info.manas.edu.kg/uploads/kantin/foods/smyNtc_5fJbBDQQ6ShalWel526xm2LLK.png",
-      "fullPhotoUrl": "https://info.manas.edu.kg/uploads/kantin/foods/smyNtc_5fJbBDQQ6ShalWel526xm2LLK.png"
+      "thumbUrl": "/uploads/kantin/foods/smyNtc_5fJbBDQQ6ShalWel526xm2LLK.png",
+      "fullPhotoUrl": "/uploads/kantin/foods/smyNtc_5fJbBDQQ6ShalWel526xm2LLK.png"
     },
     {
       "id": "patatesli_gul_boregi",
@@ -349,8 +349,8 @@
         "en": "Pilaf"
       },
       "calories": 326,
-      "thumbUrl": "https://info.manas.edu.kg/uploads/kantin/foods/128.jpg",
-      "fullPhotoUrl": "https://info.manas.edu.kg/uploads/kantin/foods/128.jpg"
+      "thumbUrl": "/uploads/kantin/foods/128.jpg",
+      "fullPhotoUrl": "/uploads/kantin/foods/128.jpg"
     },
     {
       "id": "yayla_corbasi",
@@ -437,8 +437,8 @@
         "en": "Kıymalı Lahana"
       },
       "calories": 240,
-      "thumbUrl": "https://info.manas.edu.kg/uploads/kantin/foods/zoVZTg1Qnpjbe6-qG8PU8yTZEaPWMIHZ.png",
-      "fullPhotoUrl": "https://info.manas.edu.kg/uploads/kantin/foods/zoVZTg1Qnpjbe6-qG8PU8yTZEaPWMIHZ.png"
+      "thumbUrl": "/uploads/kantin/foods/zoVZTg1Qnpjbe6-qG8PU8yTZEaPWMIHZ.png",
+      "fullPhotoUrl": "/uploads/kantin/foods/zoVZTg1Qnpjbe6-qG8PU8yTZEaPWMIHZ.png"
     },
     {
       "id": "etli_bezelye",
@@ -448,8 +448,8 @@
         "en": "Etli Bezelye"
       },
       "calories": 298,
-      "thumbUrl": "https://info.manas.edu.kg/uploads/kantin/foods/gFeDBWviM5pHtkKDqOsTdfs4KOQzk90v.png",
-      "fullPhotoUrl": "https://info.manas.edu.kg/uploads/kantin/foods/gFeDBWviM5pHtkKDqOsTdfs4KOQzk90v.png"
+      "thumbUrl": "/uploads/kantin/foods/gFeDBWviM5pHtkKDqOsTdfs4KOQzk90v.png",
+      "fullPhotoUrl": "/uploads/kantin/foods/gFeDBWviM5pHtkKDqOsTdfs4KOQzk90v.png"
     },
     {
       "id": "seker_pare",
@@ -612,6 +612,6 @@
   "meta": {
     "timezone": "Asia/Bishkek",
     "source": "manas_kantin",
-    "lastUpdated": "2026-12-15T18:26:56.887Z"
+    "lastUpdated": "2026-12-16T11:04:17.938Z"
   }
 }
