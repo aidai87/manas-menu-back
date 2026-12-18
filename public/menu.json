@@ -1,48 +1,40 @@
 {
   "foods": [
     {
-      "id": "nohutli_ispanak_corbasi",
+      "id": "yemekhane",
       "name": {
-        "tr": "Nohutlı Ispanak Çorbası",
-        "ru": "Суп",
-        "en": "Soup"
+        "tr": "Yemekhane",
+        "ru": "Yemekhane",
+        "en": "Yemekhane"
       },
-      "calories": 168,
-      "thumbUrl": "/uploads/kantin/foods/27.jpg",
-      "fullPhotoUrl": "/uploads/kantin/foods/27.jpg"
+      "calories": 0
     },
     {
-      "id": "patates_musakka",
+      "id": "oba_cay_bahcesi",
       "name": {
-        "tr": "Patates Musakka",
-        "ru": "Patates Musakka",
-        "en": "Patates Musakka"
+        "tr": "Oba Çay Bahçesi",
+        "ru": "Oba Çay Bahçesi",
+        "en": "Oba Çay Bahçesi"
       },
-      "calories": 345,
-      "thumbUrl": "/uploads/kantin/foods/130.jpg",
-      "fullPhotoUrl": "/uploads/kantin/foods/130.jpg"
+      "calories": 0
     },
     {
-      "id": "sehriyeli_pirinc_pilavi",
+      "id": "kantin_ve_kafeteryalar",
       "name": {
-        "tr": "Şehriyeli Pirinç Pilavı",
-        "ru": "Рисовый плов с вермишелью",
-        "en": "Vermicelli Rice Pilaf"
+        "tr": "Kantin ve Kafeteryalar",
+        "ru": "Kantin ve Kafeteryalar",
+        "en": "Kantin ve Kafeteryalar"
       },
-      "calories": 365,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/sehriyeli_pirinc_pilavi.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/sehriyeli_pirinc_pilavi.jpg"
+      "calories": 0
     },
     {
-      "id": "yogurt",
+      "id": "turk_dunyasi_millet_kiraathanesi",
       "name": {
-        "tr": "Yoğurt",
-        "ru": "Йогурт",
-        "en": "Yogurt"
+        "tr": "Türk Dünyası Millet Kıraathanesi",
+        "ru": "Türk Dünyası Millet Kıraathanesi",
+        "en": "Türk Dünyası Millet Kıraathanesi"
       },
-      "calories": 158,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/yogurt.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/yogurt.jpg"
+      "calories": 0
     },
     {
       "id": "yogurtlu_eriste_corbasi",
@@ -87,370 +79,9 @@
       "calories": 297,
       "thumbUrl": "/uploads/kantin/foods/1zxVbLodRq1x1T2pNWJKisPXl0VFw91t.jpg",
       "fullPhotoUrl": "/uploads/kantin/foods/1zxVbLodRq1x1T2pNWJKisPXl0VFw91t.jpg"
-    },
-    {
-      "id": "bors_corbasi",
-      "name": {
-        "tr": "Borş Çorbası",
-        "ru": "Суп",
-        "en": "Soup"
-      },
-      "calories": 240,
-      "thumbUrl": "/uploads/kantin/foods/4.jpg",
-      "fullPhotoUrl": "/uploads/kantin/foods/4.jpg"
-    },
-    {
-      "id": "kirgiz_mantisi",
-      "name": {
-        "tr": "Kırgız Mantısı",
-        "ru": "Манты",
-        "en": "Turkish Dumplings"
-      },
-      "calories": 490,
-      "thumbUrl": "/uploads/kantin/foods/111.jpg",
-      "fullPhotoUrl": "/uploads/kantin/foods/111.jpg"
-    },
-    {
-      "id": "lokma_tatlisi",
-      "name": {
-        "tr": "Lokma Tatlısı",
-        "ru": "Десерт",
-        "en": "Dessert"
-      },
-      "calories": 200,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/lokma_tatlisi.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/lokma_tatlisi.jpg"
-    },
-    {
-      "id": "mas_corbasi",
-      "name": {
-        "tr": "Maş Çorbası",
-        "ru": "Суп",
-        "en": "Soup"
-      },
-      "calories": 155,
-      "thumbUrl": "/uploads/kantin/foods/caqN-bC5CCSEpJPC2z8VZIeMz5JADJl0.jpg",
-      "fullPhotoUrl": "/uploads/kantin/foods/caqN-bC5CCSEpJPC2z8VZIeMz5JADJl0.jpg"
-    },
-    {
-      "id": "et_haslama",
-      "name": {
-        "tr": "Et Haşlama",
-        "ru": "Отварное мясо",
-        "en": "Boiled Meat"
-      },
-      "calories": 900,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/et_haslama.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/et_haslama.jpg"
-    },
-    {
-      "id": "meyve",
-      "name": {
-        "tr": "Meyve",
-        "ru": "Фрукты",
-        "en": "Fruit"
-      },
-      "calories": 60,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/meyve.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/meyve.jpg"
-    },
-    {
-      "id": "suzme_mercimek_corbasi",
-      "name": {
-        "tr": "Süzme Mercimek Çorbası",
-        "ru": "Суп",
-        "en": "Soup"
-      },
-      "calories": 176,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/suzme_mercimek_corbasi.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/suzme_mercimek_corbasi.jpg"
-    },
-    {
-      "id": "etli_kuru_fasulye",
-      "name": {
-        "tr": "Etli Kuru Fasulye",
-        "ru": "Фасоль с мясом",
-        "en": "White Beans with Meat"
-      },
-      "calories": 310,
-      "thumbUrl": "/uploads/kantin/foods/pabaa7jSH35TlhwxZGFI7fxRhQvEUliK.jpg",
-      "fullPhotoUrl": "/uploads/kantin/foods/pabaa7jSH35TlhwxZGFI7fxRhQvEUliK.jpg"
-    },
-    {
-      "id": "cacik",
-      "name": {
-        "tr": "Cacık",
-        "ru": "Джаджик",
-        "en": "Cacik (Yogurt Dip)"
-      },
-      "calories": 200,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/cacik.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/cacik.jpg"
-    },
-    {
-      "id": "taneli_sebze_corbasi",
-      "name": {
-        "tr": "Taneli Sebze Çorbası",
-        "ru": "Суп",
-        "en": "Soup"
-      },
-      "calories": 125,
-      "thumbUrl": "/uploads/kantin/foods/42.jpg",
-      "fullPhotoUrl": "/uploads/kantin/foods/42.jpg"
-    },
-    {
-      "id": "soslu_kofte",
-      "name": {
-        "tr": "Soslu Köfte",
-        "ru": "Котлеты",
-        "en": "Meatballs"
-      },
-      "calories": 315,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/soslu_kofte.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/soslu_kofte.jpg"
-    },
-    {
-      "id": "spagetti",
-      "name": {
-        "tr": "Spagetti",
-        "ru": "Spagetti",
-        "en": "Spagetti"
-      },
-      "calories": 360,
-      "thumbUrl": "/uploads/kantin/foods/232.jpg",
-      "fullPhotoUrl": "/uploads/kantin/foods/232.jpg"
-    },
-    {
-      "id": "ezogelin_corbasi",
-      "name": {
-        "tr": "Ezogelin Çorbası",
-        "ru": "Суп Эзогелин",
-        "en": "Ezogelin Soup"
-      },
-      "calories": 217,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/ezogelin_corbasi.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/ezogelin_corbasi.jpg"
-    },
-    {
-      "id": "kiymali_pirasa",
-      "name": {
-        "tr": "Kıymalı Pırasa",
-        "ru": "Kıymalı Pırasa",
-        "en": "Kıymalı Pırasa"
-      },
-      "calories": 225,
-      "thumbUrl": "/uploads/kantin/foods/smyNtc_5fJbBDQQ6ShalWel526xm2LLK.png",
-      "fullPhotoUrl": "/uploads/kantin/foods/smyNtc_5fJbBDQQ6ShalWel526xm2LLK.png"
-    },
-    {
-      "id": "patatesli_gul_boregi",
-      "name": {
-        "tr": "Patatesli Gül Böreği",
-        "ru": "Розовый бурек с картофелем",
-        "en": "Rose Shaped Potato Börek"
-      },
-      "calories": 310,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/patatesli_gul_boregi.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/patatesli_gul_boregi.jpg"
-    },
-    {
-      "id": "arpa_sehriye_corbasi",
-      "name": {
-        "tr": "Arpa Şehriye Çorbası",
-        "ru": "Суп с ячменной лапшой",
-        "en": "Barley Vermicelli Soup"
-      },
-      "calories": 186,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/arpa_sehriye_corbasi.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/arpa_sehriye_corbasi.jpg"
-    },
-    {
-      "id": "orman_kebabi",
-      "name": {
-        "tr": "Orman Kebabı",
-        "ru": "Лесной кебаб",
-        "en": "Forest Kebab"
-      },
-      "calories": 191,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/orman_kebabi.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/orman_kebabi.jpg"
-    },
-    {
-      "id": "soslu_bulgur_pilavi",
-      "name": {
-        "tr": "Soslu Bulgur Pilavı",
-        "ru": "Булгур плов с соусом",
-        "en": "Bulgur Pilaf with Sauce"
-      },
-      "calories": 315,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/soslu_bulgur_pilavi.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/soslu_bulgur_pilavi.jpg"
-    },
-    {
-      "id": "revani_tatlisi",
-      "name": {
-        "tr": "Revani Tatlısı",
-        "ru": "Ревани",
-        "en": "Revani Cake"
-      },
-      "calories": 323,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/revani_tatlisi.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/revani_tatlisi.jpg"
-    },
-    {
-      "id": "tavuk_baget_firin_patates",
-      "name": {
-        "tr": "Tavuk Baget-Fırın Patates",
-        "ru": "Куриные голени с запеченным картофелем",
-        "en": "Chicken Drumstick with Baked Potato"
-      },
-      "calories": 402,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/tavuk_baget_firin_patates.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/tavuk_baget_firin_patates.jpg"
-    },
-    {
-      "id": "mercimek_corbasi",
-      "name": {
-        "tr": "Mercimek Çorbası",
-        "ru": "Чечевичный суп",
-        "en": "Lentil Soup"
-      },
-      "calories": 176,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/mercimek_corbasi.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/mercimek_corbasi.jpg"
-    },
-    {
-      "id": "ozbek_pilavi",
-      "name": {
-        "tr": "Özbek Pilavı",
-        "ru": "Плов",
-        "en": "Pilaf"
-      },
-      "calories": 326,
-      "thumbUrl": "/uploads/kantin/foods/128.jpg",
-      "fullPhotoUrl": "/uploads/kantin/foods/128.jpg"
-    },
-    {
-      "id": "yayla_corbasi",
-      "name": {
-        "tr": "Yayla Çorbası",
-        "ru": "Суп Яйла",
-        "en": "Yayla Soup"
-      },
-      "calories": 175,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/yayla_corbasi.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/yayla_corbasi.jpg"
-    },
-    {
-      "id": "kurdak",
-      "name": {
-        "tr": "Kurdak",
-        "ru": "Kurdak",
-        "en": "Kurdak"
-      },
-      "calories": 525,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/kurdak.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/kurdak.jpg"
-    },
-    {
-      "id": "mevsim_salatasi",
-      "name": {
-        "tr": "Mevsim Salatası",
-        "ru": "Mevsim Salatası",
-        "en": "Mevsim Salatası"
-      },
-      "calories": 180,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/mevsim_salatasi.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/mevsim_salatasi.jpg"
-    },
-    {
-      "id": "etli_nohut",
-      "name": {
-        "tr": "Etli Nohut",
-        "ru": "Etli Nohut",
-        "en": "Etli Nohut"
-      },
-      "calories": 365,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/etli_nohut.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/etli_nohut.jpg"
-    },
-    {
-      "id": "bakla_corbasi",
-      "name": {
-        "tr": "Bakla Çorbası",
-        "ru": "Суп",
-        "en": "Soup"
-      },
-      "calories": 258,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/bakla_corbasi.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/bakla_corbasi.jpg"
-    },
-    {
-      "id": "izmir_kofte",
-      "name": {
-        "tr": "İzmir Köfte",
-        "ru": "Измирские котлеты",
-        "en": "Izmir Meatballs"
-      },
-      "calories": 365,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/izmir_kofte.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/izmir_kofte.jpg"
-    },
-    {
-      "id": "soslu_makarna",
-      "name": {
-        "tr": "Soslu Makarna",
-        "ru": "Макароны с соусом",
-        "en": "Pasta with Sauce"
-      },
-      "calories": 322,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/soslu_makarna.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/soslu_makarna.jpg"
-    },
-    {
-      "id": "kiymali_lahana",
-      "name": {
-        "tr": "Kıymalı Lahana",
-        "ru": "Kıymalı Lahana",
-        "en": "Kıymalı Lahana"
-      },
-      "calories": 240,
-      "thumbUrl": "/uploads/kantin/foods/zoVZTg1Qnpjbe6-qG8PU8yTZEaPWMIHZ.png",
-      "fullPhotoUrl": "/uploads/kantin/foods/zoVZTg1Qnpjbe6-qG8PU8yTZEaPWMIHZ.png"
-    },
-    {
-      "id": "etli_bezelye",
-      "name": {
-        "tr": "Etli Bezelye",
-        "ru": "Etli Bezelye",
-        "en": "Etli Bezelye"
-      },
-      "calories": 298,
-      "thumbUrl": "/uploads/kantin/foods/gFeDBWviM5pHtkKDqOsTdfs4KOQzk90v.png",
-      "fullPhotoUrl": "/uploads/kantin/foods/gFeDBWviM5pHtkKDqOsTdfs4KOQzk90v.png"
-    },
-    {
-      "id": "seker_pare",
-      "name": {
-        "tr": "Şeker Pare",
-        "ru": "Шекерпаре",
-        "en": "Sekerpare"
-      },
-      "calories": 140,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/seker_pare.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/seker_pare.jpg"
     }
   ],
   "menus": [
-    {
-      "date": "2026-12-17",
-      "items": [
-        "nohutli_ispanak_corbasi",
-        "patates_musakka",
-        "sehriyeli_pirinc_pilavi",
-        "yogurt"
-      ]
-    },
     {
       "date": "2026-12-18",
       "items": [
@@ -459,128 +90,11 @@
         "karisik_komposto",
         "sebzeli_tavuk_gogsu"
       ]
-    },
-    {
-      "date": "2026-12-19",
-      "items": [
-        "bors_corbasi",
-        "kirgiz_mantisi",
-        "lokma_tatlisi",
-        "yogurt"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "items": [
-        "mas_corbasi",
-        "et_haslama",
-        "sehriyeli_bulgur_pilavi",
-        "meyve"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "items": [
-        "suzme_mercimek_corbasi",
-        "etli_kuru_fasulye",
-        "sehriyeli_pirinc_pilavi",
-        "cacik"
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "items": [
-        "taneli_sebze_corbasi",
-        "soslu_kofte",
-        "spagetti",
-        "meyve"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "items": [
-        "ezogelin_corbasi",
-        "kiymali_pirasa",
-        "patatesli_gul_boregi",
-        "yogurt"
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "items": [
-        "arpa_sehriye_corbasi",
-        "orman_kebabi",
-        "soslu_bulgur_pilavi",
-        "revani_tatlisi"
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "items": [
-        "mas_corbasi",
-        "tavuk_baget_firin_patates",
-        "sehriyeli_pirinc_pilavi",
-        "karisik_komposto"
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "items": [
-        "mercimek_corbasi",
-        "ozbek_pilavi",
-        "meyve",
-        "yogurt"
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "items": [
-        "yayla_corbasi",
-        "kurdak",
-        "sehriyeli_bulgur_pilavi",
-        "mevsim_salatasi"
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "items": [
-        "ezogelin_corbasi",
-        "etli_nohut",
-        "sehriyeli_pirinc_pilavi",
-        "cacik"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "items": [
-        "bakla_corbasi",
-        "izmir_kofte",
-        "soslu_makarna",
-        "meyve"
-      ]
-    },
-    {
-      "date": "2026-12-30",
-      "items": [
-        "mercimek_corbasi",
-        "kiymali_lahana",
-        "patatesli_gul_boregi",
-        "yogurt"
-      ]
-    },
-    {
-      "date": "2026-12-31",
-      "items": [
-        "arpa_sehriye_corbasi",
-        "etli_bezelye",
-        "sehriyeli_bulgur_pilavi",
-        "seker_pare"
-      ]
     }
   ],
   "meta": {
     "timezone": "Asia/Bishkek",
     "source": "manas_kantin",
-    "lastUpdated": "2026-12-17T04:44:41.912Z"
+    "lastUpdated": "2026-12-18T04:01:11.638Z"
   }
 }
