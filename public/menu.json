@@ -37,64 +37,64 @@
       "calories": 0
     },
     {
-      "id": "taneli_sebze_corbasi",
+      "id": "ezogelin_corbasi",
       "name": {
-        "tr": "Taneli Sebze Çorbası",
-        "ru": "Суп",
-        "en": "Soup"
+        "tr": "Ezogelin Çorbası",
+        "ru": "Суп Эзогелин",
+        "en": "Ezogelin Soup"
       },
-      "calories": 125,
-      "thumbUrl": "/uploads/kantin/foods/42.jpg",
-      "fullPhotoUrl": "/uploads/kantin/foods/42.jpg"
+      "calories": 217,
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/ezogelin_corbasi.jpg",
+      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/ezogelin_corbasi.jpg"
     },
     {
-      "id": "soslu_kofte",
+      "id": "kiymali_pirasa",
       "name": {
-        "tr": "Soslu Köfte",
-        "ru": "Котлеты",
-        "en": "Meatballs"
+        "tr": "Kıymalı Pırasa",
+        "ru": "Kıymalı Pırasa",
+        "en": "Kıymalı Pırasa"
       },
-      "calories": 315,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/soslu_kofte.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/soslu_kofte.jpg"
+      "calories": 225,
+      "thumbUrl": "/uploads/kantin/foods/smyNtc_5fJbBDQQ6ShalWel526xm2LLK.png",
+      "fullPhotoUrl": "/uploads/kantin/foods/smyNtc_5fJbBDQQ6ShalWel526xm2LLK.png"
     },
     {
-      "id": "spagetti",
+      "id": "patatesli_gul_boregi",
       "name": {
-        "tr": "Spagetti",
-        "ru": "Spagetti",
-        "en": "Spagetti"
+        "tr": "Patatesli Gül Böreği",
+        "ru": "Розовый бурек с картофелем",
+        "en": "Rose Shaped Potato Börek"
       },
-      "calories": 360,
-      "thumbUrl": "/uploads/kantin/foods/232.jpg",
-      "fullPhotoUrl": "/uploads/kantin/foods/232.jpg"
+      "calories": 310,
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/patatesli_gul_boregi.jpg",
+      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/patatesli_gul_boregi.jpg"
     },
     {
-      "id": "meyve",
+      "id": "yogurt",
       "name": {
-        "tr": "Meyve",
-        "ru": "Фрукты",
-        "en": "Fruit"
+        "tr": "Yoğurt",
+        "ru": "Йогурт",
+        "en": "Yogurt"
       },
-      "calories": 60,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/meyve.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/meyve.jpg"
+      "calories": 158,
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/yogurt.jpg",
+      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/yogurt.jpg"
     }
   ],
   "menus": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "items": [
-        "taneli_sebze_corbasi",
-        "soslu_kofte",
-        "spagetti",
-        "meyve"
+        "ezogelin_corbasi",
+        "kiymali_pirasa",
+        "patatesli_gul_boregi",
+        "yogurt"
       ]
     }
   ],
   "meta": {
     "timezone": "Asia/Bishkek",
     "source": "manas_kantin",
-    "lastUpdated": "2026-12-22T05:39:58.976Z"
+    "lastUpdated": "2026-12-23T04:53:08.106Z"
   }
 }
